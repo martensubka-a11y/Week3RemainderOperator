@@ -1,0 +1,14 @@
+C:\Users\marte\source\repos\Week3RemainderOperator\bin\Debug\net10.0\Week3RemainderOperator.exe
+C:\Users\marte\source\repos\Week3RemainderOperator\bin\Debug\net10.0\Week3RemainderOperator.deps.json
+C:\Users\marte\source\repos\Week3RemainderOperator\bin\Debug\net10.0\Week3RemainderOperator.runtimeconfig.json
+C:\Users\marte\source\repos\Week3RemainderOperator\bin\Debug\net10.0\Week3RemainderOperator.dll
+C:\Users\marte\source\repos\Week3RemainderOperator\bin\Debug\net10.0\Week3RemainderOperator.pdb
+C:\Users\marte\source\repos\Week3RemainderOperator\obj\Debug\net10.0\Week3RemainderOperator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marte\source\repos\Week3RemainderOperator\obj\Debug\net10.0\Week3RemainderOperator.AssemblyInfoInputs.cache
+C:\Users\marte\source\repos\Week3RemainderOperator\obj\Debug\net10.0\Week3RemainderOperator.AssemblyInfo.cs
+C:\Users\marte\source\repos\Week3RemainderOperator\obj\Debug\net10.0\Week3RemainderOperator.csproj.CoreCompileInputs.cache
+C:\Users\marte\source\repos\Week3RemainderOperator\obj\Debug\net10.0\Week3RemainderOperator.dll
+C:\Users\marte\source\repos\Week3RemainderOperator\obj\Debug\net10.0\refint\Week3RemainderOperator.dll
+C:\Users\marte\source\repos\Week3RemainderOperator\obj\Debug\net10.0\Week3RemainderOperator.pdb
+C:\Users\marte\source\repos\Week3RemainderOperator\obj\Debug\net10.0\Week3RemainderOperator.genruntimeconfig.cache
+C:\Users\marte\source\repos\Week3RemainderOperator\obj\Debug\net10.0\ref\Week3RemainderOperator.dll
